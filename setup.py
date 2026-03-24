@@ -8,7 +8,7 @@ setup(
     version=__version__,
     description='Straglr',
     long_description='Short tandem repeat genotyping using long reads',
-    url='https://github.com/bcgsc/straglr.git',
+    url='https://github.com/BirolLab/straglr.git',
     author='Readman Chiu',
     author_email='rchiu@bcgsc.ca',
     license='BCCA',
