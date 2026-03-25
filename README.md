@@ -13,7 +13,7 @@ conda env create --name straglr --file=environment.yaml
 ```
 Straglr can be added to the environment via `pip`,
 ```
-pip install git+https://github.com/bcgsc/straglr.git@v1.3.0#egg=straglr
+pip install git+https://github.com/BirolLab/straglr.git@v1.3.0#egg=straglr
 ```
 (for example to install v1.3.0), or run directly from the cloned repository:
 ```
